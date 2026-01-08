@@ -8,7 +8,7 @@ public class Array {
 
 
     public void print() {
-        for (int i = 0; i < items.length; i++) {
+        for (int i = 0; i < count; i++) {
             System.out.println(items[i]);
         }
     }
@@ -39,7 +39,7 @@ public class Array {
             throw new IllegalArgumentException();
         }
 
-        for (int i = index; i < count; i++) {
+        for (int i = index; i < count - 1; i++) {
             items[i] = items[i+1];
         }
         count--;
